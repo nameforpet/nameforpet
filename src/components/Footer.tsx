@@ -33,6 +33,7 @@ export default function Footer() {
                 <li><Link href="/" className="hover:text-brand-600 transition-colors">AI Pet Name Generator</Link></li>
                 <li><Link href="/browse" className="hover:text-brand-600 transition-colors">Browse 17,900+ Names</Link></li>
                 <li><Link href="/gallery" className="hover:text-brand-600 transition-colors">Pet Photo Gallery</Link></li>
+                <li><Link href="/blog" className="hover:text-brand-600 transition-colors">Pet Behavior Blog</Link></li>
               </ul>
             </div>
             <div>

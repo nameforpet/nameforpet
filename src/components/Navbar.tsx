@@ -115,6 +115,18 @@ export default function Navbar({
             </Link>
 
             <Link
+              href="/blog"
+              className={`px-3 py-1.5 text-xs sm:text-sm font-semibold rounded-full transition-colors flex items-center gap-1.5 ${
+                pathname?.startsWith('/blog')
+                  ? 'bg-stone-200/80 text-stone-900 font-bold'
+                  : 'text-stone-600 hover:text-stone-900 hover:bg-stone-200/50'
+              }`}
+            >
+              <BookOpen className="w-3.5 h-3.5 text-amber-500" />
+              <span>Blog</span>
+            </Link>
+
+            <Link
               href="/contact"
               className={`px-3 py-1.5 text-xs sm:text-sm font-semibold rounded-full transition-colors hidden md:inline-flex items-center gap-1.5 ${
                 pathname === '/contact'
@@ -166,6 +178,19 @@ export default function Navbar({
                 >
                   <BookOpen className="w-4 h-4 text-amber-500 shrink-0" />
                   <span>Browse Names</span>
+                </Link>
+
+                <Link
+                  href="/blog"
+                  onClick={() => setIsMobileNavOpen(false)}
+                  className={`flex items-center gap-2.5 px-3 py-2 text-xs font-bold rounded-xl transition-colors ${
+                    pathname?.startsWith('/blog')
+                      ? 'bg-brand-50 text-brand-600'
+                      : 'text-stone-800 hover:bg-stone-50 hover:text-brand-600'
+                  }`}
+                >
+                  <BookOpen className="w-4 h-4 text-emerald-500 shrink-0" />
+                  <span>Pet Blog</span>
                 </Link>
 
                 <div className="h-[1px] bg-stone-100 my-1" />

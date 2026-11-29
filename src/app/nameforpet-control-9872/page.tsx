@@ -54,10 +54,12 @@ import {
   Lock,
   LogOut,
   ShieldCheck,
-  ShieldAlert
+  ShieldAlert,
+  BookOpen
 } from 'lucide-react';
+import BlogManagerPanel from '@/components/admin/BlogManagerPanel';
 
-type TabType = 'orders' | 'users' | 'whatsapp' | 'catalog' | 'system';
+type TabType = 'orders' | 'users' | 'whatsapp' | 'catalog' | 'blogs' | 'system';
 
 const STATUS_OPTIONS: { id: OrderStatus; label: string; color: string }[] = [
   { id: 'pending', label: 'Pending', color: 'bg-amber-500/20 text-amber-300 border-amber-500/30' },
@@ -440,6 +442,19 @@ export default function AdminPage() {
           >
             <Tag className="w-4 h-4" />
             <span>Band Catalog &amp; Pricing</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setActiveTab('blogs')}
+            className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-2 ${
+              activeTab === 'blogs'
+                ? 'bg-amber-500 text-stone-950 shadow-md shadow-amber-500/20'
+                : 'text-stone-400 hover:text-white'
+            }`}
+          >
+            <BookOpen className="w-4 h-4" />
+            <span>Blog Manager</span>
           </button>
 
           <button
@@ -1171,6 +1186,8 @@ export default function AdminPage() {
       {/* ═════════════════════════════════════════════════════════
           TAB 4: SYSTEM & CLOUD STATUS
       ═════════════════════════════════════════════════════════ */}
+      {activeTab === 'blogs' && <BlogManagerPanel />}
+
       {activeTab === 'system' && (
         <div className="space-y-6">
           
