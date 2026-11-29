@@ -229,7 +229,7 @@ export default function BlogArticleView({ slug, initialPost }: BlogArticleViewPr
                       </h2>
                       <div className="mt-2.5 space-y-3 text-sm sm:text-base text-stone-700 leading-relaxed">
                         {section.content.split('\n\n').map((para, i) => (
-                          <p key={i}>{para}</p>
+                          <p key={i} className="whitespace-pre-line">{para}</p>
                         ))}
                       </div>
                     </div>

@@ -143,6 +143,127 @@ export const INITIAL_BLOGS: BlogPost[] = [
     featured: true,
     isUserAdded: false,
   },
+  {
+    id: 'blog-does-your-dog-really-love-you',
+    slug: 'does-your-dog-really-love-you-heres-how-to-know',
+    title: "Does Your Dog Really Love You? Here's How to Know",
+    excerpt:
+      "If you've ever looked at your dog and wondered whether you're their favorite person or just the one who fills the food bowl, here are 9 science-backed signs your dog truly loves you.",
+    category: 'Pet Science',
+    author: 'NameForPet Editorial',
+    publishedAt: '2026-11-29',
+    readTime: '6 min read',
+    coverImage: 'https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1000&q=80',
+    coverImageAlt: 'Sweet golden-brown dog looking softly into its owner eyes with raised puppy-eyes eyebrows',
+    intro:
+      "Short answer: very likely, yes. If you've ever looked at your dog and wondered whether you're their favorite person or just the one who fills the food bowl, you're in good company. Almost every dog owner asks this at some point. The good news is that your dog has probably been telling you the answer all along, in a language you can learn to read.",
+    sectionGroupTitle: 'Science & 9 signs your dog loves you',
+    sections: [
+      {
+        id: 'sec-science',
+        heading: 'First, what does science say?',
+        content:
+          "Dogs may not feel love in exactly the way people do, but research suggests their bodies respond to us in a similar way. When you cuddle, talk to, or gaze at your dog, both of you get a boost of oxytocin, the hormone linked to bonding and trust. Their brain's reward system also lights up through dopamine, which is part of why time with you feels so good to them.\n\nIn other words, the bond isn't just in your imagination. It's measurable.",
+      },
+      {
+        id: 'sec-1',
+        number: 1,
+        heading: 'Their tail says it first',
+        content:
+          "A relaxed, gently wagging tail held at a comfortable height usually means a happy dog. If the wag gets so big that their whole back end joins in, you're getting the full welcome.",
+      },
+      {
+        id: 'sec-2',
+        number: 2,
+        heading: 'They look into your eyes',
+        content:
+          "Soft, relaxed eye contact is something dogs developed especially for living with humans. Wolves tend to treat a stare as a challenge, but your dog uses a calm gaze to connect. Bonus: those quiet moments trigger oxytocin in both of you, so you're strengthening your bond just by looking at each other.",
+        image: 'https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Dog holding soft, loving eye contact with raised eyebrows',
+        imageCaption: 'Quiet eye contact releases oxytocin — the bonding hormone — in both you and your dog.',
+      },
+      {
+        id: 'sec-3',
+        number: 3,
+        heading: 'They celebrate your return',
+        content:
+          "Whether you were gone eight hours or eight minutes, your dog acts like the best thing in the world just walked in. That joy is about you, not just walks or treats. (If your dog seems panicky rather than happy when you leave and return, they may have separation anxiety, so keep your own comings and goings low-key and talk to your vet.)",
+        image: '/blog/dog-greeting-hero.jpg',
+        imageAlt: 'Joyful dog welcoming its owner home at the entryway',
+        imageCaption: 'Whether you were gone eight hours or eight minutes, your return is pure celebration.',
+      },
+      {
+        id: 'sec-4',
+        number: 4,
+        heading: 'They lick you',
+        content:
+          "Licking is learned in puppyhood, when pups lick their mother and littermates to show closeness. When your dog licks your hand or face, they're treating you like family.",
+      },
+      {
+        id: 'sec-5',
+        number: 5,
+        heading: 'They bring you toys',
+        content:
+          "A slobbery ball dropped in your lap is a gift. Your dog is sharing their most prized possession and inviting you to play. Say yes when you can, since play is good exercise and a great bonding session. Not sure what they like? Try a mix of squeaky, rope, crinkly, and chew toys and see which one they go for.",
+        image: '/blog/dog-bringing-toy.jpg',
+        imageAlt: 'Dog gently holding a plush toy in its mouth as a gift',
+        imageCaption: 'Sharing a favorite toy is both a present and an invitation to bond through play.',
+      },
+      {
+        id: 'sec-6',
+        number: 6,
+        heading: 'They do the "puppy eyes" eyebrow lift',
+        content:
+          "Dogs make more facial expressions when someone is watching them, which suggests they do it to communicate. Raising the inner eyebrows makes their eyes look bigger and more baby-like, and researchers believe it tugs at our caring instincts. Yes, your dog may be working you a little, and it's adorable.",
+      },
+      {
+        id: 'sec-7',
+        number: 7,
+        heading: 'They follow you from room to room',
+        content:
+          "If you can't go to the kitchen or bathroom without company, that's a sign you're their favorite person. If it starts to feel like too much, give them something to do, like a puzzle toy, so they can enjoy their own company too.",
+      },
+      {
+        id: 'sec-8',
+        number: 8,
+        heading: 'They sleep close to you',
+        content:
+          "Sleeping is when animals are most vulnerable, so choosing to snooze beside you shows deep trust. Studies suggest dogs with a secure bond to their owners actually sleep better when nearby. It's about safety and comfort, not just warmth.",
+        image: '/blog/dog-sleeping-closeness.jpg',
+        imageAlt: 'Dog sleeping peacefully curled up beside its owner on a sofa',
+        imageCaption: 'Dogs with a secure bond actually sleep more deeply when resting beside you.',
+      },
+      {
+        id: 'sec-9',
+        number: 9,
+        heading: 'They wiggle with excitement',
+        content:
+          "Dogs are honest about their feelings. A full-body wiggle means they're too happy to stay still because you're around.",
+      },
+      {
+        id: 'sec-10',
+        heading: 'So, is your dog a big fan of yours?',
+        content:
+          "You don't need to tick every box. Dogs show affection in different ways, and personality matters too. Some are cuddlers, some are playful, and some love you quietly from across the room. If your dog does even a few of these things regularly, you can relax: they love you.",
+      },
+      {
+        id: 'sec-11',
+        heading: 'How to show love back',
+        content:
+          "Dogs may not grasp the idea of \"I love you,\" but they understand what you do:\n\n• Give them a favorite treat or a new toy\n• Play a game they enjoy\n• Offer a good belly rub\n• Spend calm, focused time together",
+        image: 'https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?auto=format&fit=crop&w=1000&q=80',
+        imageAlt: 'Happy dog relaxing on a soft rug while getting a gentle belly rub from its owner',
+        imageCaption: 'A gentle belly rub and focused, calm time together speak volumes in dog language.',
+      },
+    ],
+    takeaway:
+      "You don't need to see every sign on this list. Whether your dog greets you with a full-body wiggle, brings you a favorite toy, or simply curls up beside you to sleep, their love is real and backed by science.",
+    sourceNote:
+      'Based on the points from PetMD\'s article "Does My Dog Love Me?" (reviewed by Jennifer Coates, DVM).',
+    tags: ['Dog Love', 'Oxytocin', 'Dog Behavior', 'Pet Science', 'Puppy Eyes'],
+    featured: false,
+    isUserAdded: false,
+  },
 ];
 
 export function slugifyBlogTitle(title: string): string {
