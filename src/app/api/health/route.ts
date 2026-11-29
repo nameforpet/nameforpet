@@ -9,19 +9,26 @@ async function checkSupabase(): Promise<{ ok: boolean; latencyMs?: number; detai
   if (!url || !key || url === 'your-supabase-url') {
     return { ok: false, detail: 'Not configured' };
   }
-  try {
+  const attemptPing = async () => {
     const start = Date.now();
-    // Ping the Supabase REST endpoint directly (no table dependency)
     const res = await fetch(`${url}/rest/v1/`, {
       headers: { 'apikey': key, 'Authorization': `Bearer ${key}` },
-      signal: AbortSignal.timeout(6000),
+      signal: AbortSignal.timeout(12000),
+      cache: 'no-store',
     });
     const latencyMs = Date.now() - start;
-    // 200 or 404 both mean the server is reachable and auth passed
     if (res.status < 500) return { ok: true, latencyMs, detail: 'Connected' };
     return { ok: false, latencyMs, detail: `HTTP ${res.status}` };
-  } catch (e: unknown) {
-    return { ok: false, detail: e instanceof Error ? e.message : 'Unreachable' };
+  };
+
+  try {
+    return await attemptPing();
+  } catch {
+    try {
+      return await attemptPing();
+    } catch (e: unknown) {
+      return { ok: false, detail: e instanceof Error ? e.message : 'Unreachable' };
+    }
   }
 }
 

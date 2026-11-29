@@ -151,3 +151,27 @@ body {
   animation: laser-veil 2.2s ease-in-out infinite alternate;
   will-change: top, opacity;
 }
+
+/* ── Animated running gradient border for upload box ── */
+@keyframes gradient-spin {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.upload-gradient-border {
+  position: relative;
+  border-radius: 1.5rem; /* matches rounded-3xl */
+  padding: 2px;
+  background: linear-gradient(270deg, #f97316, #fb923c, #fbbf24, #ec4899, #a78bfa, #f97316);
+  background-size: 300% 300%;
+  animation: gradient-spin 3s ease infinite;
+}
+
+.upload-gradient-border-inner {
+  position: relative;
+  border-radius: calc(1.5rem - 2px);
+  background: white;
+  width: 100%;
+  height: 100%;
+}

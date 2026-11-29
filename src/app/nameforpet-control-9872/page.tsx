@@ -1330,9 +1330,11 @@ export default function AdminPage() {
             {/* Quick Summary Banner */}
             <div className="mt-6 p-4 rounded-2xl bg-stone-950 border border-stone-800 flex flex-col sm:flex-row items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <div className="w-3 h-3 rounded-full bg-emerald-400 animate-ping" />
+                <div className={`w-3 h-3 rounded-full animate-ping ${healthData?.status === 'healthy' ? 'bg-emerald-400' : 'bg-amber-400'}`} />
                 <span className="text-xs font-bold text-stone-200">
-                  All 3 core cloud systems are verified online and operational.
+                  {healthData?.status === 'healthy'
+                    ? 'All 3 core cloud systems are verified online and operational.'
+                    : 'One or more cloud checks reported a warning — click Refresh to re-check.'}
                 </span>
               </div>
               <span className="text-[11px] text-stone-500 font-mono">

@@ -144,6 +144,92 @@ export const INITIAL_BLOGS: BlogPost[] = [
     isUserAdded: false,
   },
   {
+    id: 'blog-why-cats-love-small-boxes',
+    slug: 'why-cats-love-sleeping-in-small-boxes',
+    title: 'Why Do Cats Love Sleeping in Small Boxes? The Science Behind One of the Internet\'s Favorite Cat Habits',
+    excerpt:
+      'You bought an expensive cat bed. Your cat chose the cardboard box it came in. Here is what science says is really going on — from stress relief to ancient instincts to surprising optical illusions.',
+    category: 'Cat Care',
+    author: 'NameForPet Editorial',
+    publishedAt: '2026-11-29',
+    readTime: '5 min read',
+    coverImage: 'https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1000&q=80',
+    coverImageAlt: 'Fluffy tabby cat sitting smugly inside a cardboard delivery box',
+    intro:
+      'Every cat owner knows the scene: a delivery arrives, the box hits the floor, and within seconds there is a cat inside it, looking smug. It is not random. Researchers have found several good reasons, and they overlap in a surprisingly neat way.',
+    sectionGroupTitle: 'Why cats and boxes are inseparable',
+    sections: [
+      {
+        id: 'sec-quick-facts',
+        heading: 'Quick Facts',
+        content:
+          "• A cat's comfortable \"thermoneutral\" zone is about 86–97 °F (30–36 °C) — warmer than most homes.\n• In a Utrecht University shelter study, cats with a hiding box were already less stressed by day 3.\n• In the \"If I Fits I Sits\" citizen-science study, 30 cats completed the experiment (out of 561 interested owners).",
+      },
+      {
+        id: 'sec-1',
+        number: 1,
+        heading: 'A Box Is a Stress-Relief Room',
+        content:
+          'The strongest evidence comes from the Netherlands. Veterinary scientist Claudia Vinke and colleagues at Utrecht University split newly arrived shelter cats into two groups: one got a hiding box, the other did not. Their behavior was scored over two weeks using a cat stress scale.\n\nBy day three, the cats with boxes were measurably calmer, and their stress scores varied less. Cats without boxes sometimes did fine, but others showed much higher stress. By day 14 the no-box cats had mostly caught up, which suggests boxes help most during the scary first days in a new place. The study appeared in Applied Animal Behaviour Science.\n\nTakeaway: a box gives a cat control. They decide when to hide, when to peek out, and when to rejoin the world.',
+        image: 'https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=900&q=80',
+        imageAlt: 'Calm ginger cat peeking out from inside a cozy cardboard box',
+        imageCaption: 'Having a hideout to retreat to measurably lowers stress in shelter cats within days.',
+      },
+      {
+        id: 'sec-2',
+        number: 2,
+        heading: 'Ancient Instincts: Predator and Prey',
+        content:
+          'Your cat is a skilled hunter, but also small enough to be hunted. Wild cats rest in tight, enclosed spots where nothing can approach from behind. A box with walls on every side recreates that safety. From inside, a cat can watch the room, stay hidden, and pounce when something interesting walks by. Think of it as a tiny, portable ambush hideout.',
+      },
+      {
+        id: 'sec-3',
+        number: 3,
+        heading: 'Boxes Are Warm',
+        content:
+          'Cats are most comfortable at roughly 86–97 °F (30–36 °C). Curling up in a snug cardboard box traps body heat, and cardboard is a decent insulator. That is also why cats often ignore plastic tubs but adore a cardboard box, and why they flock to sunny spots and baskets of warm laundry.',
+        image: 'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80',
+        imageAlt: 'Sleek black cat curled tightly into a small warm cardboard box',
+        imageCaption: 'Cardboard insulates surprisingly well — perfect for a species that craves warmth.',
+      },
+      {
+        id: 'sec-4',
+        number: 4,
+        heading: 'If It Looks Like a Box, a Cat Will Sit In It',
+        content:
+          'In a quirky citizen-science study titled "If I Fits I Sits," researchers at Hunter College tested whether cats would sit inside an optical illusion: a square that is not really drawn, only implied by corner shapes (a Kanizsa square). Cats chose these illusory squares about as often as real squares. Only 30 cats completed the study, so the sample is small, but it hints that cats really are drawn to the idea of an enclosed space.\n\nThat also explains the viral squares of tape on the floor.',
+      },
+      {
+        id: 'sec-comparison',
+        heading: 'Quick Comparison',
+        content:
+          "Stress relief — Calm, control, privacy — Strong (controlled shelter study)\nSafety instinct — Protected back and sides — Widely accepted, mostly observational\nWarmth — Heat retention — Solid physiology\nIllusion pull — Irresistible \"enclosed\" shape — Interesting, small sample",
+      },
+      {
+        id: 'sec-faq',
+        heading: 'Curious Questions, Answered',
+        content:
+          "Q: Why does my cat pick the box over the expensive bed?\nA: Boxes are snugger, warmer, and have walls to hide behind. Many beds are open and bulky, so they do not give the same sense of enclosure.\n\nQ: Is a cat hiding in a box always stressed?\nA: No. Many relaxed cats love boxes simply for comfort and privacy. But a cat that suddenly hides far more than usual, or stops eating, deserves a vet check.\n\nQ: Does size matter?\nA: Yes. The box should be just big enough for your cat to turn around and curl up. Snug beats spacious.\n\nQ: Do big cats do it too?\nA: Zoos often give lions and tigers cardboard boxes as enrichment, and they happily play in them. Boxes are a feline thing, big or small.",
+      },
+      {
+        id: 'sec-tips',
+        heading: 'How to Make the Perfect Cat Box',
+        content:
+          "1. Pick a sturdy cardboard box just a bit bigger than your cat when curled up.\n2. Cut a doorway or two so they can see out and escape easily.\n3. Add a soft blanket or old T-shirt for warmth and a familiar scent.\n4. Place it somewhere calm but not isolated, such as a corner of the living room.\n5. Keep a few boxes around and rotate them to keep things interesting.\n6. Remove tape, staples, and plastic bits, and avoid boxes with strong chemical smells.",
+        image: 'https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=900&q=80',
+        imageAlt: 'Cozy orange tabby cat snuggled perfectly inside a custom cat box with a soft blanket',
+        imageCaption: 'A snug box with a soft blanket and familiar scent is the ultimate cat comfort zone.',
+      },
+    ],
+    takeaway:
+      'Cats love small boxes because they offer safety, warmth, and control all at once — and their brains seem happy to treat even a drawn square as a hideout. Next time your cat squeezes into something that is clearly too small, you will know it is not silly. It is smart cat engineering.',
+    sourceNote:
+      'Sources: Vinke et al., Utrecht University, Applied Animal Behaviour Science (2014); thermoneutral zone per U.S. National Research Council via ZME Science; "If I Fits I Sits" (Hunter College) via Discover Magazine and PBS NewsHour. This article is general information, not veterinary advice.',
+    tags: ['Cat Behavior', 'Cat Care', 'Cat Science', 'Feline Instincts', 'Cat Box'],
+    featured: false,
+    isUserAdded: false,
+  },
+  {
     id: 'blog-does-your-dog-really-love-you',
     slug: 'does-your-dog-really-love-you-heres-how-to-know',
     title: "Does Your Dog Really Love You? Here's How to Know",

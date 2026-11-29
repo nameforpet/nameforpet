@@ -278,57 +278,59 @@ export default function PetPhotoUploader({ onImageSelected, isLoading }: PetPhot
         </div>
       )}
 
-      {/* Drag & Drop Card */}
-      <div
-        onDrop={handleDrop}
-        onDragOver={handleDragOver}
-        onDragLeave={handleDragLeave}
-        className={`relative overflow-hidden rounded-2xl sm:rounded-3xl border-2 border-dashed p-6 sm:p-10 text-center transition-all duration-300 ${
-          isDragging
-            ? 'border-brand-500 bg-brand-50/70 scale-[1.01]'
-            : 'border-stone-300 hover:border-brand-400 bg-white shadow-xs hover:shadow-md'
-        }`}
-      >
-        <div className="flex flex-col items-center">
-          <div className="w-16 h-16 sm:w-20 sm:h-20 mb-3 sm:mb-4 rounded-2xl sm:rounded-3xl bg-brand-100 flex items-center justify-center text-brand-600 shadow-inner group-hover:scale-105 transition-transform">
-            <Camera className="w-8 h-8 sm:w-10 sm:h-10 stroke-[1.6]" />
-          </div>
+      {/* Drag & Drop Card — animated gradient border wrapper */}
+      <div className={`upload-gradient-border transition-all duration-300 ${isDragging ? 'scale-[1.01]' : ''}`}>
+        <div
+          onDrop={handleDrop}
+          onDragOver={handleDragOver}
+          onDragLeave={handleDragLeave}
+          className={`upload-gradient-border-inner relative overflow-hidden p-6 sm:p-10 text-center transition-all duration-300 ${
+            isDragging
+              ? 'bg-brand-50/70'
+              : 'bg-white'
+          }`}
+        >
+          <div className="flex flex-col items-center">
+            <div className="w-16 h-16 sm:w-20 sm:h-20 mb-3 sm:mb-4 rounded-2xl sm:rounded-3xl bg-brand-100 flex items-center justify-center text-brand-600 shadow-inner group-hover:scale-105 transition-transform">
+              <Camera className="w-8 h-8 sm:w-10 sm:h-10 stroke-[1.6]" />
+            </div>
 
-          <h3 className="text-xl sm:text-2xl font-black text-stone-800 tracking-tight">
-            Add Your Pet&apos;s Photo
-          </h3>
-          <p className="mt-1.5 text-stone-500 text-xs sm:text-sm max-w-md px-2 leading-relaxed">
-            Snap a live picture of your pet or upload a photo. Our Vision AI scans coat colors, eye shades, and breed traits to suggest personalized names!
-          </p>
+            <h3 className="text-xl sm:text-2xl font-black text-stone-800 tracking-tight">
+              Add Your Pet&apos;s Photo
+            </h3>
+            <p className="mt-1.5 text-stone-500 text-xs sm:text-sm max-w-md px-2 leading-relaxed">
+              Snap a live picture of your pet or upload a photo. Our Vision AI scans coat colors, eye shades, and breed traits to suggest personalized names!
+            </p>
 
-          {/* Action Buttons: Take Picture & Choose Photo */}
-          <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3 w-full sm:w-auto">
-            {/* Primary: Take Live Picture */}
-            <button
-              type="button"
-              disabled={isLoading}
-              onClick={() => startCamera('environment')}
-              className="w-full sm:w-auto px-6 py-3.5 bg-brand-500 hover:bg-brand-600 text-white font-bold rounded-2xl sm:rounded-full shadow-md shadow-brand-500/25 hover:shadow-lg transition-all flex items-center justify-center gap-2.5 text-sm active:scale-95 cursor-pointer"
-            >
-              <Camera className="w-4 h-4 stroke-[2.2]" />
-              <span>Take a Picture</span>
-            </button>
+            {/* Action Buttons: Take Picture & Choose Photo */}
+            <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3 w-full sm:w-auto">
+              {/* Primary: Take Live Picture */}
+              <button
+                type="button"
+                disabled={isLoading}
+                onClick={() => startCamera('environment')}
+                className="w-full sm:w-auto px-6 py-3.5 bg-brand-500 hover:bg-brand-600 text-white font-bold rounded-2xl sm:rounded-full shadow-md shadow-brand-500/25 hover:shadow-lg transition-all flex items-center justify-center gap-2.5 text-sm active:scale-95 cursor-pointer"
+              >
+                <Camera className="w-4 h-4 stroke-[2.2]" />
+                <span>Take a Picture</span>
+              </button>
 
-            {/* Secondary: Choose / Upload from Device */}
-            <button
-              type="button"
-              disabled={isLoading}
-              onClick={() => fileInputRef.current?.click()}
-              className="w-full sm:w-auto px-6 py-3.5 bg-stone-900 hover:bg-stone-800 text-white font-bold rounded-2xl sm:rounded-full shadow-md transition-all flex items-center justify-center gap-2.5 text-sm active:scale-95 cursor-pointer"
-            >
-              <Upload className="w-4 h-4 stroke-[2.2]" />
-              <span>Upload Photo</span>
-            </button>
-          </div>
+              {/* Secondary: Choose / Upload from Device */}
+              <button
+                type="button"
+                disabled={isLoading}
+                onClick={() => fileInputRef.current?.click()}
+                className="w-full sm:w-auto px-6 py-3.5 bg-stone-900 hover:bg-stone-800 text-white font-bold rounded-2xl sm:rounded-full shadow-md transition-all flex items-center justify-center gap-2.5 text-sm active:scale-95 cursor-pointer"
+              >
+                <Upload className="w-4 h-4 stroke-[2.2]" />
+                <span>Upload Photo</span>
+              </button>
+            </div>
 
-          <div className="mt-4 inline-flex items-center justify-center gap-1.5 px-3 py-1 rounded-full bg-stone-50 border border-stone-200/80 text-[11px] text-stone-500 font-medium">
-            <FileImage className="w-3.5 h-3.5 text-stone-400" />
-            <span>Works with Camera or JPG, PNG, WEBP · Max 15 MB</span>
+            <div className="mt-4 inline-flex items-center justify-center gap-1.5 px-3 py-1 rounded-full bg-stone-50 border border-stone-200/80 text-[11px] text-stone-500 font-medium">
+              <FileImage className="w-3.5 h-3.5 text-stone-400" />
+              <span>Works with Camera or JPG, PNG, WEBP · Max 15 MB</span>
+            </div>
           </div>
         </div>
       </div>
@@ -521,3 +523,4 @@ export default function PetPhotoUploader({ onImageSelected, isLoading }: PetPhot
     </div>
   );
 }
+
